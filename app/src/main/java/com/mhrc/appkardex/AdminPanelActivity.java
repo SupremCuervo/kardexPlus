@@ -500,20 +500,34 @@ public class AdminPanelActivity extends AppCompatActivity {
 			}
 		}
 
-		Map<String, Object> maestroUpdate = new HashMap<>();
-		maestroUpdate.put("gruposAsignados", gruposSeleccionados);
-		maestroUpdate.put("materiasAsignadas", materiasSeleccionadas);
-		maestroUpdate.put("carreraAsignada", carrera);
-		maestroUpdate.put("asignaciones", asignaciones);
-		maestroUpdate.put("estado", "aprobado");
+		// IMPORTANTE: Copiar faceData de "usuarios" a "maestros" antes de aprobar
+		db.collection("usuarios").document(uidMaestro).get()
+			.addOnSuccessListener(usuarioDoc -> {
+				if (usuarioDoc.exists()) {
+					Map<String, Object> faceData = (Map<String, Object>) usuarioDoc.get("faceData");
+					
+					Map<String, Object> maestroUpdate = new HashMap<>();
+					maestroUpdate.put("gruposAsignados", gruposSeleccionados);
+					maestroUpdate.put("materiasAsignadas", materiasSeleccionadas);
+					maestroUpdate.put("carreraAsignada", carrera);
+					maestroUpdate.put("asignaciones", asignaciones);
+					maestroUpdate.put("estado", "aprobado");
+					
+					// Copiar faceData a la colección maestros si existe
+					if (faceData != null && !faceData.isEmpty()) {
+						maestroUpdate.put("faceData", faceData);
+						android.util.Log.d("AdminPanel", "✓ faceData copiado de usuarios a maestros para: " + uidMaestro);
+					} else {
+						android.util.Log.w("AdminPanel", "⚠ No se encontró faceData en usuarios para: " + uidMaestro);
+					}
 
-		// Actualizar maestro y usuario
-		db.collection("maestros").document(uidMaestro).update(maestroUpdate)
-			.addOnCompleteListener(task -> {
-				if (task.isSuccessful()) {
-					// Actualizar también en la colección de usuarios
-					db.collection("usuarios").document(uidMaestro).update("estado", "aprobado")
-						.addOnCompleteListener(task2 -> {
+					// Actualizar maestro y usuario
+					db.collection("maestros").document(uidMaestro).update(maestroUpdate)
+						.addOnCompleteListener(task -> {
+							if (task.isSuccessful()) {
+								// Actualizar también en la colección de usuarios
+								db.collection("usuarios").document(uidMaestro).update("estado", "aprobado")
+									.addOnCompleteListener(task2 -> {
 							// Actualizar a todos los alumnos de esa carrera y grupos con el maestro para esas materias
 							final int[] totalActualizados = {0};
 							final int totalAsignaciones = gruposSeleccionados.size() * materiasSeleccionadas.size();
@@ -541,10 +555,18 @@ public class AdminPanelActivity extends AppCompatActivity {
 									});
 								}
 							}
+									});
+							} else {
+								Toast.makeText(this, "Error al asignar maestro", Toast.LENGTH_SHORT).show();
+							}
 						});
 				} else {
-					Toast.makeText(this, "Error al asignar maestro", Toast.LENGTH_SHORT).show();
+					Toast.makeText(this, "Error: Usuario no encontrado", Toast.LENGTH_SHORT).show();
 				}
+			})
+			.addOnFailureListener(e -> {
+				android.util.Log.e("AdminPanel", "Error al obtener datos de usuario: " + e.getMessage());
+				Toast.makeText(this, "Error al obtener datos del usuario", Toast.LENGTH_SHORT).show();
 			});
 	}
 
@@ -643,18 +665,43 @@ public class AdminPanelActivity extends AppCompatActivity {
 				if (task.isSuccessful() && task.getResult().size() >= 30) {
 					Toast.makeText(this, "Este grupo ya tiene 30 alumnos", Toast.LENGTH_SHORT).show();
 				} else {
-					Map<String, Object> updates = new HashMap<>();
-					updates.put("estado", "aprobado");
-					updates.put("grupo", grupoFinal);
+					// IMPORTANTE: Copiar faceData de "usuarios" a "alumnos" antes de aprobar
+					db.collection("usuarios").document(uid).get()
+						.addOnSuccessListener(usuarioDoc -> {
+							if (usuarioDoc.exists()) {
+								Map<String, Object> faceData = (Map<String, Object>) usuarioDoc.get("faceData");
+								
+								Map<String, Object> updates = new HashMap<>();
+								updates.put("estado", "aprobado");
+								updates.put("grupo", grupoFinal);
+								
+								// Copiar faceData a la colección alumnos si existe
+								if (faceData != null && !faceData.isEmpty()) {
+									updates.put("faceData", faceData);
+									android.util.Log.d("AdminPanel", "✓ faceData copiado de usuarios a alumnos para: " + uid);
+								} else {
+									android.util.Log.w("AdminPanel", "⚠ No se encontró faceData en usuarios para: " + uid);
+								}
 
-					db.collection("alumnos").document(uid).update(updates);
-					db.collection("usuarios").document(uid).update("estado", "aprobado");
+								db.collection("alumnos").document(uid).update(updates)
+									.addOnSuccessListener(aVoid -> {
+										android.util.Log.d("AdminPanel", "✓ Alumno actualizado en colección alumnos");
+									});
+								db.collection("usuarios").document(uid).update("estado", "aprobado");
 
-					// Asignar maestros a las materias del alumno si ya existen asignaciones
-					asignarMaestrosAAlumno(uid, carrera, grupoFinal);
+								// Asignar maestros a las materias del alumno si ya existen asignaciones
+								asignarMaestrosAAlumno(uid, carrera, grupoFinal);
 
-					Toast.makeText(this, "Alumno aceptado", Toast.LENGTH_SHORT).show();
-					loadPendingAlumnos();
+								Toast.makeText(this, "Alumno aceptado", Toast.LENGTH_SHORT).show();
+								loadPendingAlumnos();
+							} else {
+								Toast.makeText(this, "Error: Usuario no encontrado", Toast.LENGTH_SHORT).show();
+							}
+						})
+						.addOnFailureListener(e -> {
+							android.util.Log.e("AdminPanel", "Error al obtener datos de usuario: " + e.getMessage());
+							Toast.makeText(this, "Error al obtener datos del usuario", Toast.LENGTH_SHORT).show();
+						});
 				}
 			});
 	}

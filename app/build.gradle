@@ -48,6 +48,18 @@ dependencies {
 	// PDF Generation
 	implementation libs.itextpdf
 
+<<<<<<< HEAD
+=======
+	// ML Kit Face Detection
+	implementation libs.mlkit.face.detection
+
+	// CameraX
+	implementation libs.androidx.camera.core
+	implementation libs.androidx.camera.camera2
+	implementation libs.androidx.camera.lifecycle
+	implementation libs.androidx.camera.view
+
+>>>>>>> 5a5346f1509690ed84e465cdb1921d1280ade711
 	// Testing
 	testImplementation libs.junit
 	androidTestImplementation libs.androidx.junit

@@ -425,32 +425,43 @@ public class RegisterAlumnoActivity extends AppCompatActivity {
 		}
 		alumnoData.put("calificaciones", calificacionesInit);
 		
-		android.util.Log.d(TAG, "Guardando alumno en Firestore...");
+		android.util.Log.d(TAG, "Guardando alumno temporalmente en Firestore (pendiente registro facial)...");
 		
 		// Deshabilitar botón para evitar doble registro
 		btnRegister.setEnabled(false);
 		btnRegister.setText("Registrando...");
 		
+		// Guardar temporalmente con flag de registro facial pendiente
+		alumnoData.put("faceDataPending", true); // Marca que falta el registro facial
+		
 		// Guardar en colección "alumnos"
 		db.collection("alumnos").document(uid).set(alumnoData)
 			.addOnCompleteListener(task -> {
 				if (task.isSuccessful()) {
-					android.util.Log.d(TAG, "Alumno guardado exitosamente en 'alumnos'");
+					android.util.Log.d(TAG, "Alumno guardado temporalmente en 'alumnos'");
 					
-					// También guardar en colección "usuarios"
+					// También guardar en colección "usuarios" con flag pendiente
 					Map<String, Object> usuarioData = new HashMap<>();
 					usuarioData.put("id", uid);
 					usuarioData.put("nombre", nombre);
 					usuarioData.put("email", emailFinal);
 					usuarioData.put("rol", "alumno");
-					usuarioData.put("estado", "pendiente");
+					usuarioData.put("estado", "registro_incompleto"); // Estado especial para registro incompleto
+					usuarioData.put("faceDataPending", true);
 					
 					db.collection("usuarios").document(uid).set(usuarioData)
 						.addOnCompleteListener(task2 -> {
 							if (task2.isSuccessful()) {
-								android.util.Log.d(TAG, "Usuario guardado exitosamente en 'usuarios'");
+								android.util.Log.d(TAG, "Usuario guardado temporalmente en 'usuarios'");
 								Toast.makeText(RegisterAlumnoActivity.this, 
-									"Registro exitoso. Espera autorización", Toast.LENGTH_LONG).show();
+									"Registro facial obligatorio para completar el registro", Toast.LENGTH_LONG).show();
+								
+								// Redirigir a registro facial (OBLIGATORIO)
+								android.content.Intent intent = new android.content.Intent(RegisterAlumnoActivity.this, FaceRegistrationActivity.class);
+								intent.putExtra("userId", uid);
+								intent.putExtra("userType", "alumno");
+								intent.putExtra("fromRegistration", true); // Marca que viene del registro
+								startActivity(intent);
 								finish();
 							} else {
 								android.util.Log.e(TAG, "Error al guardar en 'usuarios'", task2.getException());

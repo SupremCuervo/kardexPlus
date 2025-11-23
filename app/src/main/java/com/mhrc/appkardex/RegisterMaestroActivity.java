@@ -203,23 +203,34 @@ public class RegisterMaestroActivity extends AppCompatActivity {
 		btnRegister.setEnabled(false);
 		btnRegister.setText("Registrando...");
 
+		// Guardar temporalmente con flag de registro facial pendiente
+		maestroData.put("faceDataPending", true); // Marca que falta el registro facial
+		
 		// Guardar en Firestore
 		db.collection("maestros").document(uid).set(maestroData)
 			.addOnCompleteListener(task -> {
 				if (task.isSuccessful()) {
-					// También guardar en usuarios
+					// También guardar en usuarios con flag pendiente
 					Map<String, Object> usuarioData = new HashMap<>();
 					usuarioData.put("id", uid);
 					usuarioData.put("nombre", nombre);
 					usuarioData.put("email", tvEmail.getText().toString());
 					usuarioData.put("rol", "maestro");
-					usuarioData.put("estado", "pendiente");
+					usuarioData.put("estado", "registro_incompleto"); // Estado especial para registro incompleto
+					usuarioData.put("faceDataPending", true);
 
 					db.collection("usuarios").document(uid).set(usuarioData)
 						.addOnCompleteListener(task2 -> {
 							if (task2.isSuccessful()) {
 								Toast.makeText(RegisterMaestroActivity.this, 
-									getString(R.string.register_maestro_success), Toast.LENGTH_LONG).show();
+									"Registro facial obligatorio para completar el registro", Toast.LENGTH_LONG).show();
+								
+								// Redirigir a registro facial (OBLIGATORIO)
+								android.content.Intent intent = new android.content.Intent(RegisterMaestroActivity.this, FaceRegistrationActivity.class);
+								intent.putExtra("userId", uid);
+								intent.putExtra("userType", "maestro");
+								intent.putExtra("fromRegistration", true); // Marca que viene del registro
+								startActivity(intent);
 								finish();
 							} else {
 								btnRegister.setEnabled(true);

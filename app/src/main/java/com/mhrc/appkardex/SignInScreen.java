@@ -22,6 +22,8 @@ import com.google.firebase.auth.FirebaseUser;
 import com.google.firebase.auth.GoogleAuthProvider;
 import com.google.firebase.firestore.DocumentSnapshot;
 import com.google.firebase.firestore.FirebaseFirestore;
+import java.util.List;
+import java.util.Map;
 
 public class SignInScreen extends AppCompatActivity {
 
@@ -199,9 +201,132 @@ public class SignInScreen extends AppCompatActivity {
 		if (userType != null && !userType.equals("login")) {
 			handleRegistration(user);
 		} else {
-			// Login normal, verificar rol
-			checkUserRole(user);
+			// Login normal, primero verificar si tiene datos faciales guardados
+			checkFaceDataAndProceed(user);
 		}
+	}
+	
+	private void checkFaceDataAndProceed(FirebaseUser user) {
+		// Verificar si el usuario tiene datos faciales guardados
+		android.util.Log.d("SignInScreen", "=== INICIANDO VERIFICACIÓN DE DATOS FACIALES ===");
+		android.util.Log.d("SignInScreen", "Usuario UID: " + user.getUid());
+		
+		db.collection("usuarios").document(user.getUid()).get()
+				.addOnCompleteListener(task -> {
+					if (task.isSuccessful()) {
+						if (task.getResult().exists()) {
+							DocumentSnapshot doc = task.getResult();
+							String estado = doc.getString("estado");
+							String rol = doc.getString("rol");
+							
+							android.util.Log.d("SignInScreen", "Documento existe en Firebase");
+							android.util.Log.d("SignInScreen", "Estado: " + estado);
+							android.util.Log.d("SignInScreen", "Rol: " + rol);
+							
+							// ADMIN NO NECESITA RECONOCIMIENTO FACIAL - Acceso directo
+							if ("admin".equals(rol)) {
+								android.util.Log.d("SignInScreen", "Usuario ADMIN - Acceso directo sin reconocimiento facial");
+								checkUserRole(user);
+								return;
+							}
+							
+							// Si el usuario tiene estado "registro_incompleto", redirigir al registro facial
+							if ("registro_incompleto".equals(estado)) {
+								android.util.Log.d("SignInScreen", "Usuario con registro incompleto - REDIRIGIENDO a FaceRegistrationActivity");
+								Toast.makeText(this, "Debes completar tu registro facial para continuar", Toast.LENGTH_LONG).show();
+								Intent intent = new Intent(this, FaceRegistrationActivity.class);
+								intent.putExtra("userId", user.getUid());
+								intent.putExtra("userType", rol != null ? rol : "alumno");
+								intent.putExtra("fromRegistration", true);
+								startActivity(intent);
+								finish();
+								return;
+							}
+							
+							Map<String, Object> faceData = (Map<String, Object>) doc.get("faceData");
+							android.util.Log.d("SignInScreen", "faceData es null: " + (faceData == null));
+							
+							// VERIFICACIÓN DETALLADA DE DATOS FACIALES
+							if (faceData != null) {
+								android.util.Log.d("SignInScreen", "=== VERIFICACIÓN DETALLADA DE faceData ===");
+								android.util.Log.d("SignInScreen", "faceData keys: " + faceData.keySet());
+								android.util.Log.d("SignInScreen", "faceData completo: " + faceData.toString());
+								
+								// Verificar cada campo individualmente
+								Object samples = faceData.get("samples");
+								Object landmarks = faceData.get("landmarks");
+								Object phase1 = faceData.get("phase1_front");
+								Object sampleCount = faceData.get("sampleCount");
+								Object userId = faceData.get("userId");
+								Object timestamp = faceData.get("timestamp");
+								
+								android.util.Log.d("SignInScreen", "samples: " + (samples != null));
+								android.util.Log.d("SignInScreen", "landmarks: " + (landmarks != null));
+								android.util.Log.d("SignInScreen", "phase1_front: " + (phase1 != null));
+								android.util.Log.d("SignInScreen", "sampleCount: " + sampleCount);
+								android.util.Log.d("SignInScreen", "userId en faceData: " + userId);
+								android.util.Log.d("SignInScreen", "timestamp: " + timestamp);
+								
+								if (samples != null && samples instanceof List) {
+									android.util.Log.d("SignInScreen", "samples es List con " + ((List<?>) samples).size() + " elementos");
+									if (!((List<?>) samples).isEmpty()) {
+										Object firstSample = ((List<?>) samples).get(0);
+										android.util.Log.d("SignInScreen", "Primera muestra tipo: " + (firstSample != null ? firstSample.getClass().getSimpleName() : "null"));
+										if (firstSample instanceof List) {
+											android.util.Log.d("SignInScreen", "Primera muestra es List con " + ((List<?>) firstSample).size() + " elementos");
+										}
+									}
+								}
+							}
+							
+							// LÓGICA SIMPLIFICADA Y ROBUSTA: Si tiene faceData (aunque sea un objeto), intentar reconocimiento
+							// FaceRecognitionActivity se encargará de validar si los datos son correctos
+							if (faceData != null && !faceData.isEmpty()) {
+								android.util.Log.d("SignInScreen", "✓✓✓ Usuario tiene faceData - REDIRIGIENDO a FaceRecognitionActivity");
+								android.util.Log.d("SignInScreen", "faceData keys: " + faceData.keySet());
+								
+								// SIEMPRE redirigir a reconocimiento si tiene faceData
+								// FaceRecognitionActivity validará si los datos son correctos
+								Intent intent = new Intent(this, FaceRecognitionActivity.class);
+								intent.putExtra("userId", user.getUid());
+								startActivity(intent);
+								finish();
+								return; // Importante: salir aquí para no ejecutar checkUserRole
+							} else {
+								// No tiene datos faciales - Verificar si el estado es "aprobado" o "pendiente"
+								// Si está aprobado pero no tiene faceData, puede ser un error
+								if ("aprobado".equals(estado) || "pendiente".equals(estado)) {
+									android.util.Log.e("SignInScreen", "⚠ ERROR: Usuario con estado '" + estado + "' pero sin faceData");
+									Toast.makeText(this, "Error: Tu cuenta está " + estado + " pero no tienes registro facial. Contacta al administrador.", Toast.LENGTH_LONG).show();
+									mAuth.signOut();
+									finish();
+									return;
+								} else {
+									// No tiene datos faciales y no está aprobado - NO PERMITIR ACCESO
+									android.util.Log.d("SignInScreen", "✗ faceData es null o está vacío - RECONOCIMIENTO FACIAL OBLIGATORIO");
+									Toast.makeText(this, "Error: No tienes registro facial. Debes completar tu registro facial primero.", Toast.LENGTH_LONG).show();
+									mAuth.signOut();
+									finish();
+									return;
+								}
+							}
+						} else {
+							// Usuario no encontrado en Firestore - NO PERMITIR ACCESO
+							android.util.Log.d("SignInScreen", "✗ Usuario no existe en Firestore - RECONOCIMIENTO FACIAL OBLIGATORIO");
+							Toast.makeText(this, "Error: Usuario no encontrado. Debes completar tu registro primero.", Toast.LENGTH_LONG).show();
+							// Cerrar sesión y volver a la pantalla de selección
+							mAuth.signOut();
+							finish();
+							return;
+						}
+					} else {
+						// Error al obtener documento
+						android.util.Log.e("SignInScreen", "✗ Error al obtener documento de Firestore: " + task.getException());
+						Toast.makeText(this, "Error al verificar datos faciales. Procediendo con login normal.", Toast.LENGTH_SHORT).show();
+						checkUserRole(user);
+					}
+					android.util.Log.d("SignInScreen", "=== FIN VERIFICACIÓN DE DATOS FACIALES ===");
+				});
 	}
 
 	private void handleRegistration(FirebaseUser user) {
