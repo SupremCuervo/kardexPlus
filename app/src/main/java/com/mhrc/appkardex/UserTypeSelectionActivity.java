@@ -2,7 +2,7 @@ package com.mhrc.appkardex;
 
 import android.content.Intent;
 import android.os.Bundle;
-import android.widget.Button;
+import android.widget.ImageButton;
 import android.widget.Toast;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
@@ -15,9 +15,9 @@ public class UserTypeSelectionActivity extends AppCompatActivity {
 		super.onCreate(savedInstanceState);
 		setContentView(R.layout.activity_user_type_selection);
 
-		Button btnAlumno = findViewById(R.id.btnAlumno);
-		Button btnMaestro = findViewById(R.id.btnMaestro);
-		Button btnAdmin = findViewById(R.id.btnAdmin);
+		ImageButton btnAlumno = findViewById(R.id.btnAlumno);
+		ImageButton btnMaestro = findViewById(R.id.btnMaestro);
+		ImageButton btnAdmin = findViewById(R.id.btnAdmin);
 
 		// Botón Alumno -> Registro de Alumno
 		btnAlumno.setOnClickListener(v -> {

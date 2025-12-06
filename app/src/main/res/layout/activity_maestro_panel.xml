@@ -1,10 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView
+<androidx.coordinatorlayout.widget.CoordinatorLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
 	android:background="@color/fondo">
+
+<ScrollView
+	android:layout_width="match_parent"
+	android:layout_height="match_parent">
 
 	<LinearLayout
 		android:layout_width="match_parent"
@@ -16,7 +20,7 @@
 			android:layout_width="match_parent"
 			android:layout_height="wrap_content"
 			android:text="KARDEX DE MAESTRO"
-			android:textSize="28sp"
+			android:textSize="32sp"
 			android:textStyle="bold"
 			android:textColor="@color/black"
 			android:layout_marginBottom="24dp"
@@ -26,7 +30,7 @@
 			android:id="@+id/tvNombre"
 			android:layout_width="match_parent"
 			android:layout_height="wrap_content"
-			android:textSize="22sp"
+			android:textSize="24sp"
 			android:textStyle="bold"
 			android:textColor="@color/nombre_red"
 			android:layout_marginBottom="24dp"
@@ -37,7 +41,7 @@
 			android:layout_width="match_parent"
 			android:layout_height="wrap_content"
 			android:text="Carrera: "
-			android:textSize="16sp"
+			android:textSize="24sp"
 			android:textStyle="bold"
 			android:textColor="@color/black"
 			android:background="@color/label_background"
@@ -49,7 +53,7 @@
 			android:layout_width="match_parent"
 			android:layout_height="wrap_content"
 			android:text="Selecciona el Parcial"
-			android:textSize="18sp"
+			android:textSize="24sp"
 			android:textStyle="bold"
 			android:textColor="@color/text_primary"
 			android:layout_marginBottom="12dp"
@@ -84,10 +88,12 @@
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:text="@string/maestro_grupos"
-			android:textSize="18sp"
+			android:textSize="24sp"
 			android:textStyle="bold"
 			android:textColor="@color/text_primary"
-			android:layout_marginBottom="16dp" />
+			android:layout_marginBottom="16dp"
+			android:layout_gravity="center_horizontal"
+			/>
 
 		<LinearLayout
 			android:id="@+id/containerGrupos"
@@ -108,4 +114,16 @@
 	</LinearLayout>
 
 </ScrollView>
+
+<com.google.android.material.floatingactionbutton.FloatingActionButton
+	android:id="@+id/fabChat"
+	android:layout_width="wrap_content"
+	android:layout_height="wrap_content"
+	android:layout_gravity="bottom|end"
+	android:layout_margin="16dp"
+	android:src="@drawable/ic_chat"
+	app:backgroundTint="@color/primary"
+	app:tint="@color/white" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
 

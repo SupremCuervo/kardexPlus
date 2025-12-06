@@ -14,6 +14,11 @@ android {
 		versionCode 1
 		versionName "1.0"
 		testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+		
+		// Configuración para compatibilidad con dispositivos de 16 KB
+		ndk {
+			abiFilters 'armeabi-v7a', 'arm64-v8a', 'x86', 'x86_64'
+		}
 	}
 
 	buildTypes {
@@ -27,6 +32,12 @@ android {
 		sourceCompatibility JavaVersion.VERSION_1_8
 		targetCompatibility JavaVersion.VERSION_1_8
 	}
+	
+	packagingOptions {
+		jniLibs {
+			useLegacyPackaging = true
+		}
+	}
 }
 
 dependencies {
@@ -36,6 +47,7 @@ dependencies {
 	implementation libs.androidx.constraintlayout
 	implementation libs.androidx.viewpager2
 	implementation libs.androidx.cardview
+	implementation libs.androidx.recyclerview
 
 	// Firebase BOM (Bill of Materials)
 	implementation platform(libs.firebase.bom)
@@ -48,8 +60,6 @@ dependencies {
 	// PDF Generation
 	implementation libs.itextpdf
 
-<<<<<<< HEAD
-=======
 	// ML Kit Face Detection
 	implementation libs.mlkit.face.detection
 
@@ -59,7 +69,11 @@ dependencies {
 	implementation libs.androidx.camera.lifecycle
 	implementation libs.androidx.camera.view
 
->>>>>>> 5a5346f1509690ed84e465cdb1921d1280ade711
+	// TensorFlow Lite
+	implementation libs.tensorflow.lite
+	// TensorFlow Lite SELECT_TF_OPS (requerido para modelos con LSTM)
+	implementation 'org.tensorflow:tensorflow-lite-select-tf-ops:2.16.1'
+
 	// Testing
 	testImplementation libs.junit
 	androidTestImplementation libs.androidx.junit

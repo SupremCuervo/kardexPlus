@@ -19,7 +19,7 @@
 			android:layout_marginBottom="16dp"
 			android:text="@string/register_alumno_title"
 			android:textColor="@color/error"
-			android:textSize="28sp"
+			android:textSize="32sp"
 			android:textStyle="bold"
 			android:gravity="center" />
 
@@ -94,10 +94,12 @@
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:text="@string/register_carrera"
-			android:textSize="16sp"
+			android:textSize="24sp"
 			android:textStyle="bold"
 			android:textColor="@color/text_primary"
-			android:layout_marginBottom="8dp" />
+			android:layout_marginBottom="8dp"
+			android:layout_gravity="center_horizontal"
+			/>
 
 		<Spinner
 			android:id="@+id/spinnerCarrera"
@@ -131,9 +133,12 @@
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:text="@string/register_semestre"
-			android:textSize="16sp"
+			android:textSize="24sp"
+			android:textStyle="bold"
 			android:textColor="@color/text_primary"
-			android:layout_marginBottom="8dp" />
+			android:layout_marginBottom="8dp"
+			android:layout_gravity="center_horizontal"
+			/>
 
 		<TextView
 			android:id="@+id/tvSemestre"
@@ -150,10 +155,12 @@
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
 			android:text="@string/register_grupo"
-			android:textSize="16sp"
+			android:textSize="24sp"
 			android:textStyle="bold"
 			android:textColor="@color/text_primary"
-			android:layout_marginBottom="8dp" />
+			android:layout_marginBottom="8dp"
+			android:layout_gravity="center_horizontal"
+			/>
 
 		<Spinner
 			android:id="@+id/spinnerGrupo"
@@ -164,12 +171,14 @@
 		<TextView
 			android:id="@+id/tvPrimerParcial"
 			android:layout_width="wrap_content"
-			android:layout_height="wrap_content"
+			android:layout_height="31dp"
+			android:layout_marginBottom="24dp"
 			android:text="@string/register_primer_semestre"
+			android:textColor="@color/success_dark"
 			android:textSize="16sp"
 			android:textStyle="bold"
-			android:textColor="@color/success_dark"
-			android:layout_marginBottom="24dp" />
+			android:layout_gravity="center_horizontal"
+			/>
 
 		<androidx.appcompat.widget.AppCompatButton
 			android:id="@+id/btnRegister"
@@ -179,7 +188,7 @@
 			android:text="@string/register_button"
 			android:textSize="16sp"
 			android:background="@drawable/rounded_button_gray"
-			android:textColor="@color/black" />
+			android:textColor="@color/white" />
 
 	</LinearLayout>
 

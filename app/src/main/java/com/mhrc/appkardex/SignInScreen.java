@@ -2,8 +2,6 @@ package com.mhrc.appkardex;
 
 import android.content.Intent;
 import android.os.Bundle;
-import android.widget.Button;
-import android.widget.TextView;
 import android.widget.Toast;
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
@@ -11,7 +9,6 @@ import com.google.android.gms.auth.api.signin.GoogleSignIn;
 import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
 import com.google.android.gms.auth.api.signin.GoogleSignInClient;
 import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
-import com.google.android.gms.common.SignInButton;
 import com.google.android.gms.common.api.ApiException;
 import com.google.android.gms.tasks.OnCompleteListener;
 import com.google.android.gms.tasks.Task;
@@ -36,20 +33,13 @@ public class SignInScreen extends AppCompatActivity {
 	@Override
 	protected void onCreate(Bundle savedInstanceState) {
 		super.onCreate(savedInstanceState);
-		setContentView(R.layout.activity_sign_in);
-
 		mAuth = FirebaseAuth.getInstance();
 		db = FirebaseFirestore.getInstance();
 
 		// Obtener tipo de usuario desde la activity anterior
 		userType = getIntent().getStringExtra("userType");
 
-		TextView tvTitle = findViewById(R.id.tvSignInTitle);
-		if (userType != null && !userType.equals("login")) {
-			tvTitle.setText("Login con Google requerido");
-		}
-
-		// Configure Google Sign In - forzar selección de cuenta
+		// Configurar Google Sign In - forzar selección de cuenta
 		GoogleSignInOptions gso = new GoogleSignInOptions.Builder(GoogleSignInOptions.DEFAULT_SIGN_IN)
 				.requestIdToken(getString(R.string.default_web_client_id))
 				.requestEmail()
@@ -61,16 +51,9 @@ public class SignInScreen extends AppCompatActivity {
 		// Cerrar sesión previa de Google para forzar selección de cuenta
 		mGoogleSignInClient.signOut().addOnCompleteListener(this, task -> {
 			android.util.Log.d("SignInScreen", "Sesión de Google cerrada");
+			// Una vez cerrada la sesión previa, iniciar inmediatamente el flujo de login con Google
+			signIn();
 		});
-
-		// Configurar botón de Google Sign In
-		SignInButton signInButton = findViewById(R.id.btnGoogleSignIn);
-		if (signInButton != null) {
-			signInButton.setOnClickListener(v -> signIn());
-		} else {
-			android.util.Log.e("SignInScreen", "btnGoogleSignIn no encontrado en el layout");
-			Toast.makeText(this, "Error: Botón de login no encontrado", Toast.LENGTH_SHORT).show();
-		}
 
 		android.util.Log.d("SignInScreen", "onCreate completado - userType: " + userType);
 	}

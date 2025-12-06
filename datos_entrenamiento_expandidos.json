@@ -1,0 +1,1677 @@
+{
+  "training_data": [
+    {
+      "input": "registro alumno",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "como me registro como alumno",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "quiero registrarme como estudiante",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "inscribirme como alumno",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "nuevo alumno",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "matricular alumno",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "inscripcion estudiante",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "registrarse como alumno",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "ser alumno appkardex",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "proceso registro alumno",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "quiero ser alumno",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "como inscribirme",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "inscripcion nueva",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "registro nuevo alumno",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "quiero estudiar",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "inscribirme en la app",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "registro de estudiantes",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "como me inscribo",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "quiero ser estudiante",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "inscripcion alumnos",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "registro de alumnos",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "como registrarse",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "inscribirse como estudiante",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "nuevo registro alumno",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "matricula alumno",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "inscripcion como alumno",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "registro estudiante nuevo",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "quiero registrarme",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "inscripcion de alumnos",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "registro para alumnos",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "como ser alumno",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "inscribirme estudiante",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "registro nuevo estudiante",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "quiero inscribirme",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "inscripcion nueva alumno",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "registro de estudiante",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "como matricularme",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "inscribirse alumno",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "registro alumnos nuevos",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "quiero ser alumno nuevo",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "inscripcion como estudiante",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "registro para estudiantes",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "como inscribirse",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "inscribirme nuevo alumno",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "registro de nuevo alumno",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "quiero registrarme como alumno",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "inscripcion de estudiantes",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "registro estudiante",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "como ser estudiante",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "inscribirse nuevo estudiante",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "registro para nuevo alumno",
+      "category": "registro_alumno"
+    },
+    {
+      "input": "mis calificaciones",
+      "category": "calificaciones"
+    },
+    {
+      "input": "ver calificaciones",
+      "category": "calificaciones"
+    },
+    {
+      "input": "calificaciones parciales",
+      "category": "calificaciones"
+    },
+    {
+      "input": "notas",
+      "category": "calificaciones"
+    },
+    {
+      "input": "mis notas",
+      "category": "calificaciones"
+    },
+    {
+      "input": "ver mis notas",
+      "category": "calificaciones"
+    },
+    {
+      "input": "calificaciones actuales",
+      "category": "calificaciones"
+    },
+    {
+      "input": "mis calificaciones parciales",
+      "category": "calificaciones"
+    },
+    {
+      "input": "ver mis calificaciones",
+      "category": "calificaciones"
+    },
+    {
+      "input": "consultar calificaciones",
+      "category": "calificaciones"
+    },
+    {
+      "input": "calificaciones del semestre",
+      "category": "calificaciones"
+    },
+    {
+      "input": "notas parciales",
+      "category": "calificaciones"
+    },
+    {
+      "input": "mis calificaciones actuales",
+      "category": "calificaciones"
+    },
+    {
+      "input": "ver notas",
+      "category": "calificaciones"
+    },
+    {
+      "input": "calificaciones de materias",
+      "category": "calificaciones"
+    },
+    {
+      "input": "mis notas parciales",
+      "category": "calificaciones"
+    },
+    {
+      "input": "calificaciones p1 p2 p3",
+      "category": "calificaciones"
+    },
+    {
+      "input": "ver calificaciones parciales",
+      "category": "calificaciones"
+    },
+    {
+      "input": "notas del semestre",
+      "category": "calificaciones"
+    },
+    {
+      "input": "mis calificaciones semestre",
+      "category": "calificaciones"
+    },
+    {
+      "input": "calificaciones por materia",
+      "category": "calificaciones"
+    },
+    {
+      "input": "ver mis notas parciales",
+      "category": "calificaciones"
+    },
+    {
+      "input": "calificaciones actuales",
+      "category": "calificaciones"
+    },
+    {
+      "input": "notas de materias",
+      "category": "calificaciones"
+    },
+    {
+      "input": "mis calificaciones materias",
+      "category": "calificaciones"
+    },
+    {
+      "input": "ver calificaciones materias",
+      "category": "calificaciones"
+    },
+    {
+      "input": "calificaciones parcial 1",
+      "category": "calificaciones"
+    },
+    {
+      "input": "calificaciones parcial 2",
+      "category": "calificaciones"
+    },
+    {
+      "input": "calificaciones parcial 3",
+      "category": "calificaciones"
+    },
+    {
+      "input": "notas parcial 1",
+      "category": "calificaciones"
+    },
+    {
+      "input": "notas parcial 2",
+      "category": "calificaciones"
+    },
+    {
+      "input": "notas parcial 3",
+      "category": "calificaciones"
+    },
+    {
+      "input": "ver parcial 1",
+      "category": "calificaciones"
+    },
+    {
+      "input": "ver parcial 2",
+      "category": "calificaciones"
+    },
+    {
+      "input": "ver parcial 3",
+      "category": "calificaciones"
+    },
+    {
+      "input": "calificaciones p1",
+      "category": "calificaciones"
+    },
+    {
+      "input": "calificaciones p2",
+      "category": "calificaciones"
+    },
+    {
+      "input": "calificaciones p3",
+      "category": "calificaciones"
+    },
+    {
+      "input": "notas p1",
+      "category": "calificaciones"
+    },
+    {
+      "input": "notas p2",
+      "category": "calificaciones"
+    },
+    {
+      "input": "notas p3",
+      "category": "calificaciones"
+    },
+    {
+      "input": "calificaciones actuales semestre",
+      "category": "calificaciones"
+    },
+    {
+      "input": "mis notas del semestre",
+      "category": "calificaciones"
+    },
+    {
+      "input": "calificaciones por parcial",
+      "category": "calificaciones"
+    },
+    {
+      "input": "ver todas mis calificaciones",
+      "category": "calificaciones"
+    },
+    {
+      "input": "consultar mis notas",
+      "category": "calificaciones"
+    },
+    {
+      "input": "calificaciones completas",
+      "category": "calificaciones"
+    },
+    {
+      "input": "todas mis calificaciones",
+      "category": "calificaciones"
+    },
+    {
+      "input": "ver todas las notas",
+      "category": "calificaciones"
+    },
+    {
+      "input": "calificaciones de todas las materias",
+      "category": "calificaciones"
+    },
+    {
+      "input": "mis calificaciones todas materias",
+      "category": "calificaciones"
+    },
+    {
+      "input": "promedio",
+      "category": "promedios"
+    },
+    {
+      "input": "como se calcula el promedio",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio final",
+      "category": "promedios"
+    },
+    {
+      "input": "aprobacion",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio de materias",
+      "category": "promedios"
+    },
+    {
+      "input": "calcular promedio",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio semestre",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio final materia",
+      "category": "promedios"
+    },
+    {
+      "input": "como calcular promedio",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio para aprobar",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio minimo",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio necesario",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio de aprobacion",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio requerido",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio final semestre",
+      "category": "promedios"
+    },
+    {
+      "input": "calculo promedio",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio materias",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio todas materias",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio general",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio acumulado",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio parciales",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio p1 p2 p3",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio de parciales",
+      "category": "promedios"
+    },
+    {
+      "input": "calcular promedio parciales",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio final materia",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio para pasar",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio minimo aprobar",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio necesario aprobar",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio requerido aprobar",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio de aprobacion",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio para avanzar",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio semestre siguiente",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio reinscripcion",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio para reinscribirme",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio minimo semestre",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio todas materias",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio general semestre",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio acumulado semestre",
+      "category": "promedios"
+    },
+    {
+      "input": "calculo promedio final",
+      "category": "promedios"
+    },
+    {
+      "input": "formula promedio",
+      "category": "promedios"
+    },
+    {
+      "input": "como se promedia",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio de calificaciones",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio notas",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio calificaciones parciales",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio p1 p2 p3",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio tres parciales",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio calculo automatico",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio sistema calcula",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio automatico",
+      "category": "promedios"
+    },
+    {
+      "input": "promedio se calcula solo",
+      "category": "promedios"
+    },
+    {
+      "input": "pdf",
+      "category": "pdf"
+    },
+    {
+      "input": "kardex",
+      "category": "pdf"
+    },
+    {
+      "input": "imprimir kardex",
+      "category": "pdf"
+    },
+    {
+      "input": "generar pdf",
+      "category": "pdf"
+    },
+    {
+      "input": "documento academico",
+      "category": "pdf"
+    },
+    {
+      "input": "kardex pdf",
+      "category": "pdf"
+    },
+    {
+      "input": "imprimir pdf",
+      "category": "pdf"
+    },
+    {
+      "input": "generar kardex",
+      "category": "pdf"
+    },
+    {
+      "input": "descargar kardex",
+      "category": "pdf"
+    },
+    {
+      "input": "kardex academico",
+      "category": "pdf"
+    },
+    {
+      "input": "pdf kardex",
+      "category": "pdf"
+    },
+    {
+      "input": "imprimir documento",
+      "category": "pdf"
+    },
+    {
+      "input": "generar documento",
+      "category": "pdf"
+    },
+    {
+      "input": "kardex digital",
+      "category": "pdf"
+    },
+    {
+      "input": "pdf academico",
+      "category": "pdf"
+    },
+    {
+      "input": "documento pdf",
+      "category": "pdf"
+    },
+    {
+      "input": "imprimir documento academico",
+      "category": "pdf"
+    },
+    {
+      "input": "generar documento academico",
+      "category": "pdf"
+    },
+    {
+      "input": "kardex en pdf",
+      "category": "pdf"
+    },
+    {
+      "input": "pdf de kardex",
+      "category": "pdf"
+    },
+    {
+      "input": "descargar pdf",
+      "category": "pdf"
+    },
+    {
+      "input": "imprimir kardex pdf",
+      "category": "pdf"
+    },
+    {
+      "input": "generar kardex pdf",
+      "category": "pdf"
+    },
+    {
+      "input": "kardex formato pdf",
+      "category": "pdf"
+    },
+    {
+      "input": "pdf formato kardex",
+      "category": "pdf"
+    },
+    {
+      "input": "documento kardex",
+      "category": "pdf"
+    },
+    {
+      "input": "imprimir mi kardex",
+      "category": "pdf"
+    },
+    {
+      "input": "generar mi kardex",
+      "category": "pdf"
+    },
+    {
+      "input": "descargar mi kardex",
+      "category": "pdf"
+    },
+    {
+      "input": "kardex personal",
+      "category": "pdf"
+    },
+    {
+      "input": "pdf personal",
+      "category": "pdf"
+    },
+    {
+      "input": "documento personal",
+      "category": "pdf"
+    },
+    {
+      "input": "imprimir mi documento",
+      "category": "pdf"
+    },
+    {
+      "input": "generar mi documento",
+      "category": "pdf"
+    },
+    {
+      "input": "kardex completo",
+      "category": "pdf"
+    },
+    {
+      "input": "pdf completo",
+      "category": "pdf"
+    },
+    {
+      "input": "documento completo",
+      "category": "pdf"
+    },
+    {
+      "input": "kardex semestre",
+      "category": "pdf"
+    },
+    {
+      "input": "pdf semestre",
+      "category": "pdf"
+    },
+    {
+      "input": "documento semestre",
+      "category": "pdf"
+    },
+    {
+      "input": "kardex actual",
+      "category": "pdf"
+    },
+    {
+      "input": "pdf actual",
+      "category": "pdf"
+    },
+    {
+      "input": "documento actual",
+      "category": "pdf"
+    },
+    {
+      "input": "imprimir kardex actual",
+      "category": "pdf"
+    },
+    {
+      "input": "generar kardex actual",
+      "category": "pdf"
+    },
+    {
+      "input": "kardex con calificaciones",
+      "category": "pdf"
+    },
+    {
+      "input": "pdf con calificaciones",
+      "category": "pdf"
+    },
+    {
+      "input": "documento con calificaciones",
+      "category": "pdf"
+    },
+    {
+      "input": "kardex materias",
+      "category": "pdf"
+    },
+    {
+      "input": "pdf materias",
+      "category": "pdf"
+    },
+    {
+      "input": "documento materias",
+      "category": "pdf"
+    },
+    {
+      "input": "kardex todas materias",
+      "category": "pdf"
+    },
+    {
+      "input": "registro maestro",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "soy profesor quiero registrarme",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "contraseña maestros",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "quiero ser maestro",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "registro profesor",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "inscribirme como maestro",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "registro docente",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "inscribirme como profesor",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "registro como maestro",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "registro como profesor",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "registro como docente",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "quiero ser profesor",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "quiero ser docente",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "inscribirme maestro",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "inscribirme profesor",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "inscribirme docente",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "nuevo maestro",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "nuevo profesor",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "nuevo docente",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "registro nuevo maestro",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "registro nuevo profesor",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "registro nuevo docente",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "contraseña para maestros",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "clave maestros",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "password maestros",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "codigo maestros",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "contraseña registro maestro",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "clave registro maestro",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "password registro maestro",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "codigo registro maestro",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "contraseña para registro",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "clave para registro",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "password para registro",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "codigo para registro",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "registro con contraseña",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "registro con clave",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "registro con password",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "registro con codigo",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "como registrarse maestro",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "como registrarse profesor",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "como registrarse docente",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "proceso registro maestro",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "proceso registro profesor",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "proceso registro docente",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "pasos registro maestro",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "pasos registro profesor",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "pasos registro docente",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "registro maestros appkardex",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "registro profesores appkardex",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "registro docentes appkardex",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "inscribirse como maestro",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "inscribirse como profesor",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "inscribirse como docente",
+      "category": "registro_maestro"
+    },
+    {
+      "input": "no puedo iniciar sesion",
+      "category": "problemas_login"
+    },
+    {
+      "input": "error login",
+      "category": "problemas_login"
+    },
+    {
+      "input": "problema acceso",
+      "category": "problemas_login"
+    },
+    {
+      "input": "no me deja entrar",
+      "category": "problemas_login"
+    },
+    {
+      "input": "no puedo entrar",
+      "category": "problemas_login"
+    },
+    {
+      "input": "error al iniciar sesion",
+      "category": "problemas_login"
+    },
+    {
+      "input": "problema iniciar sesion",
+      "category": "problemas_login"
+    },
+    {
+      "input": "no puedo acceder",
+      "category": "problemas_login"
+    },
+    {
+      "input": "error acceso",
+      "category": "problemas_login"
+    },
+    {
+      "input": "problema acceso app",
+      "category": "problemas_login"
+    },
+    {
+      "input": "no puedo loguearme",
+      "category": "problemas_login"
+    },
+    {
+      "input": "error al loguearme",
+      "category": "problemas_login"
+    },
+    {
+      "input": "problema logueo",
+      "category": "problemas_login"
+    },
+    {
+      "input": "no me deja loguear",
+      "category": "problemas_login"
+    },
+    {
+      "input": "error iniciar sesion",
+      "category": "problemas_login"
+    },
+    {
+      "input": "problema iniciar sesion",
+      "category": "problemas_login"
+    },
+    {
+      "input": "no puedo iniciar",
+      "category": "problemas_login"
+    },
+    {
+      "input": "error al entrar",
+      "category": "problemas_login"
+    },
+    {
+      "input": "problema entrar",
+      "category": "problemas_login"
+    },
+    {
+      "input": "no me deja iniciar",
+      "category": "problemas_login"
+    },
+    {
+      "input": "error acceso app",
+      "category": "problemas_login"
+    },
+    {
+      "input": "problema acceso aplicacion",
+      "category": "problemas_login"
+    },
+    {
+      "input": "no puedo acceder app",
+      "category": "problemas_login"
+    },
+    {
+      "input": "error al acceder",
+      "category": "problemas_login"
+    },
+    {
+      "input": "problema acceder",
+      "category": "problemas_login"
+    },
+    {
+      "input": "no me deja acceder",
+      "category": "problemas_login"
+    },
+    {
+      "input": "error login google",
+      "category": "problemas_login"
+    },
+    {
+      "input": "problema login google",
+      "category": "problemas_login"
+    },
+    {
+      "input": "no puedo login google",
+      "category": "problemas_login"
+    },
+    {
+      "input": "error autenticacion google",
+      "category": "problemas_login"
+    },
+    {
+      "input": "problema autenticacion google",
+      "category": "problemas_login"
+    },
+    {
+      "input": "no puedo autenticar google",
+      "category": "problemas_login"
+    },
+    {
+      "input": "error cuenta google",
+      "category": "problemas_login"
+    },
+    {
+      "input": "problema cuenta google",
+      "category": "problemas_login"
+    },
+    {
+      "input": "no puedo usar cuenta google",
+      "category": "problemas_login"
+    },
+    {
+      "input": "error sesion google",
+      "category": "problemas_login"
+    },
+    {
+      "input": "problema sesion google",
+      "category": "problemas_login"
+    },
+    {
+      "input": "no puedo sesion google",
+      "category": "problemas_login"
+    },
+    {
+      "input": "error conexion",
+      "category": "problemas_login"
+    },
+    {
+      "input": "problema conexion",
+      "category": "problemas_login"
+    },
+    {
+      "input": "no puedo conectar",
+      "category": "problemas_login"
+    },
+    {
+      "input": "error internet",
+      "category": "problemas_login"
+    },
+    {
+      "input": "problema internet",
+      "category": "problemas_login"
+    },
+    {
+      "input": "no tengo conexion",
+      "category": "problemas_login"
+    },
+    {
+      "input": "error red",
+      "category": "problemas_login"
+    },
+    {
+      "input": "problema red",
+      "category": "problemas_login"
+    },
+    {
+      "input": "no puedo conectar red",
+      "category": "problemas_login"
+    },
+    {
+      "input": "error wifi",
+      "category": "problemas_login"
+    },
+    {
+      "input": "problema wifi",
+      "category": "problemas_login"
+    },
+    {
+      "input": "no puedo conectar wifi",
+      "category": "problemas_login"
+    },
+    {
+      "input": "error datos moviles",
+      "category": "problemas_login"
+    },
+    {
+      "input": "problema datos moviles",
+      "category": "problemas_login"
+    },
+    {
+      "input": "no puedo usar datos",
+      "category": "problemas_login"
+    },
+    {
+      "input": "como calificar",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "panel maestro",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar alumnos",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "proceso calificacion",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "como calificar alumnos",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar estudiantes",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "poner calificaciones",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "ingresar calificaciones",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar materias",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar parciales",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar parcial 1",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar parcial 2",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar parcial 3",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar p1",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar p2",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar p3",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "poner notas",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "ingresar notas",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar notas",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar estudiantes",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar alumnos grupo",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar grupo",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar materias grupo",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar alumnos materia",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar materia",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar estudiantes materia",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar alumnos parcial",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar parcial",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar estudiantes parcial",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "proceso calificar",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "como poner calificaciones",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "como ingresar calificaciones",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "como calificar estudiantes",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "como calificar alumnos",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "como poner notas",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "como ingresar notas",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "proceso poner calificaciones",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "proceso ingresar calificaciones",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "proceso calificar alumnos",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "proceso calificar estudiantes",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "pasos calificar",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "pasos poner calificaciones",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "pasos ingresar calificaciones",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "pasos calificar alumnos",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "pasos calificar estudiantes",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar en app",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar en aplicacion",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar en appkardex",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar usando app",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar usando aplicacion",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "calificar usando appkardex",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "panel calificaciones",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "panel calificar",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "panel poner calificaciones",
+      "category": "panel_maestro"
+    },
+    {
+      "input": "estado solicitud",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado pendiente",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "cuando me aprueban",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado aprobado",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "mi estado",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado registro",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado solicitud",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado aprobacion",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado usuario",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado cuenta",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado perfil",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado actual",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado mi cuenta",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado mi perfil",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado mi registro",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado mi solicitud",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado mi aprobacion",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado pendiente",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado aprobado",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado rechazado",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado activo",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado inactivo",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado validacion",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado revision",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado proceso",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "estado tramite",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "cuando me aprueban",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "cuando me validan",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "cuando me revisan",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "cuando me activan",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "cuando me aprueban cuenta",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "cuando me validan cuenta",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "cuando me revisan cuenta",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "cuando me activan cuenta",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "tiempo aprobacion",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "tiempo validacion",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "tiempo revision",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "tiempo activacion",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "cuanto tarda aprobacion",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "cuanto tarda validacion",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "cuanto tarda revision",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "cuanto tarda activacion",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "tiempo espera aprobacion",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "tiempo espera validacion",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "tiempo espera revision",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "tiempo espera activacion",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "cuando aprueban solicitud",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "cuando validan solicitud",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "cuando revisan solicitud",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "cuando activan solicitud",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "proceso aprobacion",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "proceso validacion",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "proceso revision",
+      "category": "estados_usuario"
+    },
+    {
+      "input": "proceso activacion",
+      "category": "estados_usuario"
+    }
+  ]
+}
+

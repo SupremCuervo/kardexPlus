@@ -49,6 +49,15 @@ public class AdminPanelActivity extends AppCompatActivity {
 		Button btnLogout = findViewById(R.id.btnLogout);
 		btnLogout.setOnClickListener(v -> logout());
 
+		com.google.android.material.floatingactionbutton.FloatingActionButton fabChat = 
+			findViewById(R.id.fabChat);
+		if (fabChat != null) {
+			fabChat.setOnClickListener(v -> {
+				Intent chatIntent = new Intent(AdminPanelActivity.this, ChatActivity.class);
+				startActivity(chatIntent);
+			});
+		}
+
 		tabLayout.addOnTabSelectedListener(new TabLayout.OnTabSelectedListener() {
 			@Override
 			public void onTabSelected(TabLayout.Tab tab) {

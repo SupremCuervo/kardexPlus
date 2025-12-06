@@ -57,10 +57,16 @@ public class AlumnoPanelActivity extends AppCompatActivity {
 		Button btnLogout = findViewById(R.id.btnLogout);
 		Button btnImprimirPDF = findViewById(R.id.btnImprimirPDF);
 		btnReinscripcion = findViewById(R.id.btnReinscripcion);
+		com.google.android.material.floatingactionbutton.FloatingActionButton fabChat = 
+			findViewById(R.id.fabChat);
 
 		btnLogout.setOnClickListener(v -> logout());
 		btnImprimirPDF.setOnClickListener(v -> imprimirPDF());
 		btnReinscripcion.setOnClickListener(v -> solicitarReinscripcion());
+		fabChat.setOnClickListener(v -> {
+			Intent chatIntent = new Intent(AlumnoPanelActivity.this, ChatActivity.class);
+			startActivity(chatIntent);
+		});
 
 		loadAlumnoData();
 	}

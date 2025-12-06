@@ -62,6 +62,15 @@ public class MaestroPanelActivity extends AppCompatActivity {
 			btnLogout.setOnClickListener(v -> logout());
 		}
 
+		com.google.android.material.floatingactionbutton.FloatingActionButton fabChat = 
+			findViewById(R.id.fabChat);
+		if (fabChat != null) {
+			fabChat.setOnClickListener(v -> {
+				Intent chatIntent = new Intent(MaestroPanelActivity.this, ChatActivity.class);
+				startActivity(chatIntent);
+			});
+		}
+
 		loadMaestroData();
 	}
 

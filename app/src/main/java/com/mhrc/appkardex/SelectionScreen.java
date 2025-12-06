@@ -5,6 +5,7 @@ import android.os.Bundle;
 import android.text.SpannableString;
 import android.text.style.UnderlineSpan;
 import android.widget.Button;
+import android.widget.ImageView;
 import android.widget.TextView;
 import androidx.appcompat.app.AppCompatActivity;
 
@@ -17,6 +18,7 @@ public class SelectionScreen extends AppCompatActivity {
 
 		Button btnRegistered = findViewById(R.id.btnRegistered);
 		TextView btnRegister = findViewById(R.id.btnRegister);
+		ImageView ivChatbotLogo = findViewById(R.id.ivChatbotLogo);
 
 		// Aplicar subrayado al TextView
 		String text = btnRegister.getText().toString();
@@ -27,6 +29,8 @@ public class SelectionScreen extends AppCompatActivity {
 		// Botón "¿Ya estás inscrito?" -> Login
 		btnRegistered.setOnClickListener(v -> {
 			Intent intent = new Intent(SelectionScreen.this, SignInScreen.class);
+			// Indicar que viene desde el menú principal para lanzar directamente el login
+			intent.putExtra("fromMenu", true);
 			startActivity(intent);
 		});
 
@@ -35,6 +39,14 @@ public class SelectionScreen extends AppCompatActivity {
 			Intent intent = new Intent(SelectionScreen.this, UserTypeSelectionActivity.class);
 			startActivity(intent);
 		});
+
+		// Logo del chatbot en el menú principal -> abrir pantalla de chatbot
+		if (ivChatbotLogo != null) {
+			ivChatbotLogo.setOnClickListener(v -> {
+				Intent chatIntent = new Intent(SelectionScreen.this, ChatActivity.class);
+				startActivity(chatIntent);
+			});
+		}
 	}
 }
 
